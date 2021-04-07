@@ -1,292 +1,316 @@
-《云泡漫展app》用户协议
+Tanyinger Privacy Agreement
 
-重要提示：
-请您仔细阅读以下条款，并确认您已完全理解本协议之规定，尤其是免除及限制责任的条款、知识产权条款、法律适用及争议解决条款。
+important hint:
+Please read the following terms carefully and confirm that you have fully understood the provisions of this agreement, especially the terms of exemption and limitation of liability, intellectual property terms, applicable law and dispute resolution terms.
 
-若您对本声明或本协议任何条款有异议，请停止注册或使用云泡漫展-app所提供的全部服务。
+If you have any objections to this statement or any terms of this agreement, please stop registering or use all the services provided by Yunpao Manzhan-app.
 
-一、协议的接受、变更与补充
-1、勾选本协议前选项框并点击“注册”，将视为您签署了本协议，表明您自愿接受本协议全部条款的约束，本协议将构成您“悦动听”平台（以下统称“悦动听”，包括相关关联方）之间具有约束力的法律文件。无论您是进入简书浏览网页，还是在悦动听上发布任何内容，或者是直接或通过各类方式（如站外API引用等）间接使用简书网服务和数据的行为，都将被视作已无条件接受本声明所涉全部内容。
+1. Acceptance, change and supplement of the agreement
+1. Check the box before this agreement and click "Register", it will be deemed that you have signed this agreement, indicating that you voluntarily accept the constraints of all the terms of this agreement. This agreement will constitute your "Yuedongting" platform (hereinafter collectively referred to as "Yuedong "Listen", including the binding legal documents between related parties). Whether you enter Jianshu to browse the web, publish any content on Yuedongting, or use Jianshu.com services and data directly or indirectly through various methods (such as off-site API references, etc.), it will be regarded as Have unconditionally accepted all the contents of this statement.
 
-2、知己有权利对本协议进行修改，协议修改后，悦动听将通过在相关页面公告或发送通知等方式公布修改的内容，修改后的协议一经公布即有效的代替原协议。如果您不同意本协议的修改，请立即停止访问或使用本网站或取消已经获得的服务；如果您选择继续访问或使用本网站，则视为您已接受本协议的修改。
+2. The confidant has the right to modify this agreement. After the agreement is modified, Yuedongting will publish the modified content through announcement or notification on the relevant page. The modified agreement will effectively replace the original agreement once it is published. If you do not agree to the modification of this agreement, please immediately stop accessing or using this website or cancel the services you have already obtained; if you choose to continue to access or use this website, it is deemed that you have accepted the modification of this agreement.
 
-3、签署的本协议所列明的条款，并不能完全涵盖您与悦动听之间所有的权利和义务。因此，悦动听不定期公布的其他声明、规则等均视为本协议之补充协议，为本协议不可分割的组成部分，与本协议具有同等法律效力。
+3. The terms and conditions listed in the signed agreement cannot fully cover all the rights and obligations between you and Yuedongting. Therefore, other statements, rules, etc. announced from time to time by Yuedongting are regarded as supplementary agreements to this agreement, an integral part of this agreement, and the same legal effect as this agreement.
 
-4、如本协议与悦动听平台其它协议条款不一致，以其它协议条款内容为准。
+4. If the terms of this agreement are inconsistent with other agreement terms of Yuedongting platform, the content of other agreement terms shall prevail.
 
-二、帐号密码与注册、登录
-1、帐号的取得
-(1)您确认，在您开始注册悦动听前，已经具备中华人民共和国法律规定的与您行为相适应的民事行为能力。若您不具备前述与您行为相适应的民事行为能力，则您及您的监护人应依照法律规定承担因此而导致的一切后果。
+Two, account password and registration, login
+1. Obtaining an account
+(1) You confirm that you have the civil capacity for your behavior as required by the laws of the People's Republic of China before you start to register for Yuedongting. If you do not have the aforementioned civil capacity for your behavior, you and your guardian shall bear all consequences arising therefrom in accordance with the law.
 
-(2)您注册成功后，即成为悦动听注册用户，用户须对在悦动听的注册信息的真实性、合法性、有效性承担全部责任。您可自行创建、修改昵称，但用户名和昵称的命名及使用应遵守相关法律法规并符合网络道德，不得冒充他人或恶意注册使人误认；不得利用他人的名义发布任何信息；不得恶意使用注册帐号导致其他用户误认；用户名和昵称中不能含有任何侮辱、诽谤、淫秽或暴力等侵害他人合法权益或违反公序良俗的词语。如您违反前述规定，简书有权随时限制或拒绝您使用该账号，甚至注销该账号。
-(3)用户名的管理
-1)请勿以党和国家领导人或其他名人的真实姓名、字、号、艺名、笔名、头衔等注册和使用昵称（如确为本人，需要提交相关证据并通过审核方可允许使用）；
-2)请勿以国家组织机构或其他组织机构的名称等注册和使用昵称（如确为该机构，需要提交相关证据并通过审核方可允许使用）；
-3)请勿注册和使用与其他网友相同、相仿的用户名或昵称；
-4)请勿注册和使用不文明、不健康的用户名和昵称；
-5)请勿注册和使用易产生歧义、引起他人误解或带有各种奇形怪状符号的用户名和昵称。
-6)用户以虚假信息骗取账号名称注册，或账号头像、简介等注册信息存在违法和不良信息的，简书将暂停或注销。
+(2) After you successfully register, you will become a registered user of Yuedongding, and the user shall bear full responsibility for the authenticity, legality and validity of the registered information in Yuedongting. You can create or modify nicknames yourself, but the naming and use of usernames and nicknames should comply with relevant laws and regulations and comply with network ethics. You should not pretend to be others or register maliciously to make people misidentify; you cannot publish any information in the name of others; you cannot use registration maliciously The account leads to misidentification by other users; user names and nicknames must not contain any insults, defamation, obscenity or violence words that infringe on the legal rights of others or violate public order and good customs. If you violate the foregoing regulations, Jianshu reserves the right to restrict or refuse your use of the account at any time, or even cancel the account.
+(3) User name management
+1) Please do not register and use nicknames with the real names, fonts, numbers, stage names, pseudonyms, titles, etc. of party and state leaders or other celebrities (if you are really yourself, you need to submit relevant evidence and pass the review before allowing use);
+2) Please do not register and use nicknames with the names of national organizations or other organizations (if it is the organization, relevant evidence must be submitted and approved before it can be used);
+3) Please do not register and use usernames or nicknames that are the same or similar to those of other netizens;
+4) Please do not register and use uncivilized and unhealthy user names and nicknames;
+5) Please do not register and use usernames and nicknames that are prone to ambiguity, misunderstanding by others, or with various strange-shaped symbols.
+6) If the user defrauds the account name registration with false information, or the account picture, profile and other registration information contains illegal and harmful information, the short book will be suspended or cancelled.
 
-2、请您妥善保管您注册时填写的用户帐号和密码，不要将帐号密码告知他人，因用户原因导致帐号或密码泄露而造成的法律后果由用户负责。同时，用户还应当对以此帐号登录进行的所有活动和事件承担全部后果与法律责任。
-
-3、若您的帐号或密码遗失，可以通过注册信息按照相关步骤找回密码，若您发现账号遭到未授权的使用或存在其他安全漏洞的情况，应立即告知简书。
-
-三、用户个人信息
-1、个人信息的保护
-(1)保护用户个人信息及个人隐私是简书的基本原则之一。
+2. Please take good care of the user account and password you filled in during registration, and do not inform others of the account password. The user is responsible for the legal consequences caused by the account or password leakage due to user reasons. At the same time, the user shall also bear all consequences and legal responsibilities for all activities and events performed by logging in with this account.
+
+3. If your account or password is lost, you can retrieve the password through the registration information and follow the relevant steps. If you find that your account has been used without authorization or there are other security vulnerabilities, you should immediately inform the brief.
+
+3. User personal information
+1. Protection of personal information
+(1) Protecting users' personal information and personal privacy is one of the basic principles of Jianshu.
 
-(2)您在注册帐号或使用悦动听服务的过程中，需要填写一些必要的信息。若国家法律法规有特殊规定的，您可能还需要填写真实的身份信息。若您填写的信息不完整，可能无法注册帐户，或在使用简书服务过程中受到限制。
+(2) You need to fill in some necessary information during the process of registering an account or using the service. If there are special regulations in national laws and regulations, you may also need to fill in real identity information. If the information you fill in is incomplete, you may not be able to register for an account, or you may be restricted in the process of using the short book service.
 
-(3)我们将尽一切可能采取适当的技术手段，保证您可以访问、更新和更正自己的注册信息或使用我们的服务时提供的其他个人信息，但出于安全性和身份识别（如找回密码服务）的考虑，您可能无法修改注册时提供的初始注册信息及其他验证信息。
+(3) We will do everything possible to take appropriate technical means to ensure that you can access, update and correct your registration information or other personal information provided when using our services, but for security and identification purposes (such as retrieving Password service), you may not be able to modify the initial registration information and other verification information provided during registration.
 
-(4)悦动听将运用各种安全技术和程序建立完善的管理制度来保护您的个人信息，以免遭受未经授权的访问、使用或披露。
+(4) Yuedongting will use various security technologies and procedures to establish a complete management system to protect your personal information from unauthorized access, use or disclosure.
 
-(5)未经您的同意，简书不会向简书以外的任何公司、组织和个人披露您的个人信息，但法律法规另有规定的除外。
+(5) Without your consent, Jianshu will not disclose your personal information to any company, organization or individual other than Jianshu, except as otherwise provided by laws and regulations.
 
-(6)悦动听非常重视对未成年人个人信息的保护，若未成年人（尤其是十岁以下）希望得以使用简书提供的服务，必须得到父母（监护人）的同意。
+(6) Yuedongting attaches great importance to the protection of personal information of minors. If minors (especially those under ten years old) want to use the services provided by Jianshu, they must obtain the consent of their parents (guardians).
 
-(7)悦动听将通过技术手段、强化内部管理等办法充分保护用户的个人隐私信息，保证不对外公开或向第三方披露或提供用户注册资料及用户在使用网络服务时存储在简书平台、服务器或数据库的非公开内容和信息，但下列情况除外：
-1) 事先获得用户的授权；
-2) 根据有关的法律法规要求；
-3) 按照相关政府主管部门和司法机关的要求；
-4) 为维护社会公众的利益；
-5) 为维护简书的合法权益。
-
-2、个人信息的收集
-悦动听在提供服务时，可能会收集、储存和使用下列与您有关的信息。如果您不提供相关信息，可能无法注册成为我们的用户或无法享受我们提供的某些服务，或者无法达到相关服务拟达到的效果。
-(1) 您提供的信息
-
-您在注册帐户或使用悦动听的服务时，向我们提供的相关个人信息，包括但不限于真实姓名、证件信息、电话号码、地址、电子邮件等；
-您通过悦动听的服务向其他方提供的共享信息，以及您使用我们的服务时所储存的信息。
-(2)我们获取的您的信息
-您使用悦动听服务时我们可能收集如下信息：使用简书服务时，系统可能通过cookies、web beacon或其他方式自动采集的技术信息，包括：
-1) 设备或软件信息，包括但不限于您的移动设备、网页浏览器或用于接入我们服务的其他程序所提供的配置信息、您的IP地址、位置信息、设备存储和移动设备所用的版本和设备识别码；
-2) 在使用我们服务时搜索或浏览的信息，包括但不限于您浏览过的文章、搜索的关键词，以及您在使用我们服务时浏览或要求提供的其他信息和内容详情；
-3) 有关您曾使用的移动应用（APP）和其他软件的信息，以及您曾经使用该等移动应用和软件的信息。
-
-3、个人信息的使用
-(1)我们可能将在向您提供服务的过程之中所收集的信息用作下列用途：
-1) 向您提供服务；
-2) 在我们提供服务时，用于身份验证、客户服务、安全防范、诈骗监测、存档和备份用途，确保我们向您提供的产品和服务的安全性；
-3) 帮助我们设计新服务，改善我们现有服务；
-4) 使我们更加了解您如何接入和使用我们的服务，从而针对性地回应您的个性化需求，例如个性化的帮助服务和指示，或对您和其他用户作出其他方面的回应；
-5) 软件认证或管理软件升级；
-6) 让您参与有关我们产品和服务的调查。
-
-(2)为了让您有更好的体验，也为了改善我们的服务，在符合相关法律法规的前提下，我们可能将通过某一项服务收集信息或向第三方提供用户的非个人隐私信息的方式，用于我们的其他服务。例如，在您使用我们的一项服务时所收集的信息，可能会用于向您提供特定内容，或向您展示与您相关的、非普遍推送的信息。
-
-4、隐私政策
-我们非常重视您的个人信息保护，依据最新的监管要求上线并更新了简书《隐私政策》
-
-3、用户等级分类表
-
-等级分类	条件要求	权限范围
-1	游客	无需注册	仅可浏览，不能发表文章、留言评论、不能使用打赏、付费阅读、积分等其他服务
-2	注册用户	注册	可浏览，发表文章、留言评论、打赏、或者申请开通付费连载/付费阅读等其他增值服务
-4、具体权限的开通
-用户开通简书平台具体功能或权限时（包括但不限付费阅读、付费连载、积分商城等，），简书可能将根据您登录帐号的具体情况以及届时的简书政策、规定，与您签订具体子协议，若您对不同意子协议内容，可能无法使用相关服务或功能。
-
-打赏服务使用协议见本主协议附件一
-
-5、按现状提供服务
-您理解并同意，简书的服务是按照现有技术和条件所能达到的现状提供的。简书会尽最大努力向您提供服务，确保服务的连贯性和安全性；但不能随时预见和防范法律、技术以及其他风险，包括但不限于不可抗力、病毒、木马、黑客攻击、系统不稳定、第三方服务瑕疵、政府行为等原因可能导致的服务中断、数据丢失以及其他的损失和风险。
-
-6、设备
-(1) 您应当理解，您使用简书的服务需自行准备与相关服务有关的终端设备（如电脑、调制解调器等装置），并承担所需的费用（如电话费、上网费等费用）。
-(2) 您理解并同意，您使用本服务时会耗用您的终端设备和带宽等资源。
-
-7、广告
-(1) 您同意简书可以在提供服务的过程中自行或由第三方广告商向您发送广告、推广或宣传信息（包括商业与非商业信息），其方式和范围可不经向您特别通知而变更。
-(2) 简书依照法律的规定对第三方广告商履行相关义务，您应当自行判断广告信息的真实性并为自己的判断行为负责，除法律明确规定外，您因依该广告信息进行的交易或前述广告商提供的内容而遭受的损失或损害，简书不承担责任。
-(3) 您同意，对简书服务中出现的广告信息，您应审慎判断其真实性和可靠性，除法律明确规定外，您应对依该广告信息进行的交易负责。
-(4) 您同意，所有对您收取费用的服务或功能，均不能免除您接受简书所提供的广告。因为这是简书为所有用户提供综合服务的有效对价，您阅读本协议即视为对该规则的理解和接受。
-
-五、知识产权声明
-简书作为一个内容创作与分享平台，一直鼓励用户的积极创作、共享知识、传播文化，我们尊重和鼓励用户创作的内容，认识到保护知识产权对简书生存与发展的重要性，承诺将保护知识产权作为简书运营的基本原则之一。基于该项基本原则，您应当同意：
-
-1.用户在简书上发表的全部原创内容，除另有约定外，著作权归用户本人所有。
-2.简书提供的网络服务中，包含的商标、标识、版面设计、排版方式、文本、图片、图形、动画、音频、视频等均受著作权法、商标法及其它法律保护，未经相关权利人（含简书及／或其他权利人）书面同意，任何人不得将上述内容在任何平台被直接或间接发布、使用、出于发布或使用目的的改写或再发行，或被用于其他任何商业目的。
-3.简书平台内的所有产品、技术及全部程序，其知识产权均归属简书所有，您的任何使用行为，均不视为简书向您作出了任何授权。您对简书平台之内容的合理使用行为，必须符合以下条件：
-
-(1) 您不得基于商业目的使用简书平台的内容；
-(2) 您不得对外宣称您对简书平台内容享有任何知识产权；
-(3) 当您的合理使用行为涉及除您以外的其他主体时，您在使用时必须明确告知该等主体。
-
-对于您在简书平台发布的免费内容，您同意授予简书该等作品在全球范围内的永久免费，不可撤销的、非独家的使用许可，包括但不限于：复制权、改编权、发行权、展览权、广播权、信息网络传播权、汇编权等各项著作财产权利。根据该许可，简书将有权自行或通过第三方平台或简书同集团公司旗下平台展示、推广，或通过相关平台（包括但不限于简书平台及简书官方运营的微信公众号、头条号、简书合作平台等第三方渠道等）转载分发，或以法律不禁止的其他方式使用前述内容。
-对于您的免费连载作品，简书享有优先获得独家授权的权利。当任何第三方与您就免费连载作品的出版发行、销售、改编衍生作品等在内的任何事宜进行洽谈时，您应当第一时间告知简书，并同意简书在同等条件下可以优先取得您的独家授权。
-对于您在简书上传或发表的内容，您应保证您系著作权人或已取得合法授权，并且该内容不会侵犯其他第三方的合法权益。如果第三方提出关于著作权的异议，简书有权根据具体情况向您核实，进行独立判断，并采取技术手段予以删除、屏蔽或断开链接，您应当配合。给简书或任何第三方造成损失的，您应负责全部法律责任。
-简书为用户提供「保留所有权利，禁止转载」的选项。除非获得原作者的单独授权，并邮件通知简书（邮箱：help@jianshu.com），不得转载标注了「禁止转载」的内容，否则均视为侵权。
-如果任何第三方侵犯了您相关的权利，您同意授权简书或其指定的代理人代表简书自身或您对该第三方发出通知、警告、投诉、发起行政执法、诉讼程序，或谈判和解，并且您同意在简书认为必要的情况下参与共同维权。
-简书有权但无义务对您发布的内容进行审核，有权根据相关证据结合《侵权责任法》、《信息网络传播权保护条例》等法律法规及简书社区指导原则对涉嫌侵权的内容进行处理。
-简书平台内各功能板块存在特殊规定的，优先适用特殊规定。
-六、违法行为
-1、 您在使用本服务时须遵守法律法规，不得利用本服务从事违法违规行为，以及不得利用简书服务制作、上载、复制、发布、传播或者转载如下内容，包括但不限于：
-(1) 反对宪法所确定的基本原则的；
-(2) 危害国家安全，泄露国家秘密，颠覆国家政权，破坏国家统一的；
-(3) 损害国家荣誉和利益的；
-(4) 煽动民族仇恨、民族歧视，破坏民族团结的；
-(5) 破坏国家宗教政策，宣扬邪教和封建迷信的；
-(6) 散布谣言，扰乱社会秩序，破坏社会稳定的；
-(7) 散布淫秽、色情、赌博、暴力、凶杀、恐怖或者教唆犯罪的；
-(8) 侮辱或者诽谤他人，侵害他人合法权益的；
-(9) 含有法律、行政法规禁止的其他内容的信息。
-
-2、 如果您违反了本条约定，相关国家机关或机构可能会对您提起诉讼、罚款或采取其他制裁措施，并要求简书给予协助。造成简书或第三方损害的，您应依法予以赔偿，简书不承担任何责任。
-
-3、 如果简书发现或收到他人举报您发布的信息违反本条约定，简书有权进行独立判断并采取技术手段予以删除、屏蔽或断开链接。同时，简书有权视用户的行为性质，采取包括但不限于暂停或终止服务，限制、冻结或终止账号使用，追究法律责任等措施。
-
-4、 您违反本条约定，导致任何第三方损害的，您应当独立承担责任；简书因此遭受损失的，您也应当一并赔偿。
-
-5、 违反本条约定，视为您的严重违约，简书可以中止对您的服务，解除双方间的服务协议和法律关系，且无需退还您所支付的费用（如有），视为您支付简书的违约金，如不足以弥补简书的损失的，简书还可通过其他法律途径向您追索。
-
-七、投诉处理
-1、 简书高度重视自由表达和正当权利的平衡，依照法律规定删除违法信息是简书社区的法定义务。
-2、 简书受理社区内侵犯企业或个人合法权益的侵权举报，包括但不限于涉及个人隐私、造谣与诽谤、商业侵权。
-(1) 涉及个人隐私：发布内容中直接涉及身份信息，如个人姓名、家庭住址、身份证号码、工作单位、私人电话等详细个人隐私；
-(2) 造谣、诽谤：发布内容中指名道姓（包括自然人和企业）的直接谩骂、侮辱、虚构中伤、恶意诽谤等；
-(3) 商业侵权：泄露企业商业机密及其他根据保密协议不能公开讨论的内容。
-3、 如果个人或单位发现简书上存在侵犯自身合法权益的内容，请与简书取得联系（邮箱：help@jianshu.com）。为了保证问题能够及时有效地处理，请务必提交真实有效、完整清晰的材料，否则不予受理。请使用以下格式（包括各条款的序号）：
-(1) 权利人对涉嫌侵权内容拥有商标权、著作权和/或其他依法可以行使权利的权属证明；如果举报人非权利人，请举报人提供代表企业进行举报的书面授权证明。
-(2) 充分、明确地描述侵犯了权利人合法权益的内容，提供涉嫌侵权内容在简书上的具体页面地址，指明涉嫌侵权内容中的哪些内容侵犯了上述列明的权利人的合法权益；
-(3) 权利人具体的联络信息，包括姓名、身份证或护照复印件（对自然人）、单位登记证明复印件（对单位）、通信地址、电话号码、传真和电子邮件；
-(4) 在侵权举报中加入如下关于举报内容真实性的声明：
-1) 我本人为所举报内容的合法权利人；
-2) 我举报的发布在简书社区中的内容侵犯了本人相应的合法权益；
-3) 如果本侵权举报内容不完全属实，本人将承担由此产生的一切法律责任。
-
-4、 处理流程
-(1) 您认同，简书对于投诉信息是否属于平台监督范围有权独立做出判断，并非所有申请简书都必须受理。简书受理的投诉，将在自收到举报邮件七个工作日内处理完毕并给出回复。处理期间，不提供任何电话、邮件及其他方式的查询服务。
-(2) 出现简书已经删除或处理的内容，但是百度、谷歌等搜索引擎依然可以搜索到的现象，是因为百度、谷歌等搜索引擎自带缓存，此类问题简书无权也无法处理，因此相关申请不予受理。
-(3) 此为简书社区唯一的官方的侵权投诉渠道，暂不提供其他方式处理此业务。用户在简书中的商业行为引发的法律纠纷，由交易双方自行处理，与简书无关。
-
-八、 不可抗力与免责
-1、您理解并同意，在使用简书服务的过程中，可能会遇到不可抗力等风险因素，使简书提供的服务发生中断。不可抗力是指不能预见、不能克服并不能避免且对一方或双方造成重大影响的客观事件，包括但不限于自然灾害如洪水、地震、瘟疫流行和风暴等，以及社会事件如战争、动乱、政府行为等。出现上述情况时，简书将努力在第一时间与相关单位配合，及时进行修复，但是由此给您造成的损失，简书在法律允许的范围内免责。
-
-2、在法律允许的范围内，简书对以下情形导致的服务中断或受阻不承担责任：
-(1) 受到计算机病毒、木马或其他恶意程序、黑客攻击的破坏；
-(2) 用户或简书的电脑软件、系统、硬件和通信线路出现故障；
-(3) 用户操作不当；
-(4) 用户通过非简书授权的方式使用简书服务；
-(5) 其他简书无法控制或合理预见的情形。
-
-3、您理解并同意，在使用简书服务的过程中，可能会遇到网络信息或其他用户行为带来的风险，简书不对非简书发布的任何信息的真实性、适用性、合法性承担责任，也不对因侵权行为给您造成的损害负责。这些风险包括但不限于：
-(1) 来自他人匿名或冒名的含有威胁、诽谤、令人反感或非法内容的信息；
-(2) 因使用本协议项下的服务，遭受他人误导、欺骗或其他导致或可能导致的任何心理、生理上的伤害以及经济上的损失；
-(3) 其他因网络信息或用户行为引起的风险。
-
-4、您理解并同意，简书提供的服务并非为某些特定目的（包括但不限于核设施、军事用途、医疗设施、交通通讯等重要领域）而设计，如果因为软件或服务的原因导致上述操作失败而带来的人员伤亡、财产损失和环境破坏等，简书不承担法律责任。
-
-5、简书依据本协议约定获得处理违法违规内容的权利，该权利不构成简书的义务或承诺，简书不能保证及时发现违法行为或进行相应处理。
-
-6、在任何情况下，您不应轻信借款、索要密码或其他涉及财产的网络信息。涉及财产操作的，请一定先核实对方身份，并请经常留意简书或其他部门发布的有关防范诈骗犯罪的提示。
-
-7、用户在简书发表的内容仅表明其个人的立场和观点，并不代表简书的立场或观点。作为内容的发表者，用户需自行对所发表内容负责，因所发表内容引发的一切纠纷，由该内容的发表者承担全部法律及连带责任；作为读者，用户应当自行对所看到的文章等内容进行甄别，并承担依照该等内容操作所带来的一切后果。简书不承担任何法律及连带责任。
-
-九、协议的生效与修改
-1、 您进入简书并使用简书的服务即视为您已阅读本协议并接受本协议的约束。
-2、 简书有权在必要时修改本协议条款，您可以在相关服务页面查阅最新版本的协议条款。
-3、 本协议条款变更后，如果您继续使用简书提供的服务，即视为您已接受修改后的协议。如果您不接受修改后的协议，应当退出简书并停止使用简书提供的服务。
-
-十、 服务的中止与终止
-1、 简书可能会对提供的服务内容进行不定时的变更，也可能会中断、中止或终止服务。
-2、 如发生下列任何一种情形，简书有权不经通知而中断或终止向您提供的服务：
-(1) 根据法律规定您应提交真实信息，而您提供的个人资料不真实、或与注册时信息不一致又未能提供合理证明；
-(2) 您涉嫌违反相关法律法规规定；
-(3) 按照法律规定或主管部门的要求；
-(4) 出于安全的原因或其他必要的情形；
-(5) 本协议中明确约定的其他情形。
-
-十一、 法律适用与争议解决
-1、 本协议签订地为中华人民共和国上海市徐汇区。
-2、 本协议的成立、生效、履行、解释及纠纷解决，适用中华人民共和国大陆地区法律（仅为本合同之目的，不包括香港、台湾、澳门地区）。
-3、 若您和简书之间发生任何纠纷或争议，首先应友好协商解决；协商不成的，您同意将纠纷或争议提交本协议签订地人民法院管辖。
-4、 本协议所有条款的标题仅为阅读方便，本身并无实际涵义，不能作为本协议涵义解释的依据。
-5、 本协议条款无论因何种原因部分无效或不可执行，其余条款仍有效，对双方具有约束力。
-
-十二、 未成年人使用
-1、 若用户未满18周岁，则为未成年人，应在监护人监护、指导下阅读本协议和使用简书服务。
-
-2、 未成年人用户涉世未深，容易被网络虚象迷惑，且好奇心强，遇事缺乏随机应变的处理能力，很容易被别有用心的人利用而又缺乏自我保护能力。因此，未成年人用户在使用本服务时应注意以下事项，提高安全意识，加强自我保护：
-(1) 认清网络世界与现实世界的区别，避免沉迷于网络，影响日常的学习生活；
-(2) 填写个人资料时，加强个人保护意识，以免不良分子对个人生活造成骚扰；
-(3) 在监护人或老师的指导下，学习正确使用网络；
-(4) 避免陌生网友随意会面或参与联谊活动，以免不法分子有机可乘，危及自身安全；
-(5) 在使用简书提供的相关付费服务前，应当取得监护人同意，并使用合法的自有财产获得该等付费服务。
-
-3、 监护人、学校均应在未成年人使用简书服务时多做引导。特别是家长应关心子女的成长，注意与子女的沟通，指导子女上网应该注意的安全问题，防患于未然。
-
-十三、 其他
-1、 简书将根据平台功能区分或其他需要制订其他子协议，如子协议约定与本协议不一致，优先适用子协议条款；子协议未涉及的事宜，仍以本协议为准。
-2、 如果您对本协议或本服务有意见或建议，可与简书客服联系，我们会给予您必要的帮助。
-
-附件一：简书平台打赏功能使用协议
-
-一、 用户须知
-1、 简书平台（以下简称“平台”包括简书网页端、简书app及其他各移动设备终端等）为上海佰集信息科技有限公司旗下产品。
-2、 平台按照本协议规定、各项及其不定时发布的操作规则提供基于互联网的平台用户服务。
-3、 用户在使用平台所提供各项服务过程中应当遵守当地相关的法律法规，并尊重当地的道德和风俗习惯。如用户行为违反当地法律法规或道德风俗，应为此独立承担责任。
-4、 用户有义务避免因使用平台所提供各项服务而使平台卷入政治和公共事件。
-
-二、 打赏服务介绍
-1、 用户应理解并同意，打赏服务系简书平台向注册用户提供的，允许注册用户自愿就其他简书平台注册用户发布的文章内容赠与款项以示鼓励的功能。简称为“本功能”或者“赞赏功能”。
-2、 简书平台赞赏功能用户：指经有效注册，使用简书平台赞赏功能的个人用户，简称为“你”或者“赞赏用户”。
-3、 打赏所得：指简书平台用户赠与款项的金额扣除第三方支付服务费用、以及相应渠道技术服务成本后的赞赏用户所得, 你需自行依法对打赏所得进行税务申报。
-4、 本功能是简书作为网络服务提供者，为简书用户实现自愿就其他注册用户发布的文章内容赠与款项以示鼓励的行为提供相应技术支持和支付结算渠道的功能。简书用户是否赠与，由其自行决定，但赠与后非因法定情形或相关规定的允许不可撤回；简书作为提供信息发布功能的中立平台方，为本功能的顺利实现，提供技术支持。
-
-三、 用户的权利及义务
-1、 你应当保证使用赞赏功能发布的文章由你本人创作且你本人享有发表权，或者获得原权利人合法、有效、完整的授权允许你进行发布及获得收益。
-2、 如果你所发布的文章系他人授权，对于是否使用赞赏功能、赞赏所得如何分配等，你应与原权利人事前进行协商。简书不会也无法介入你与授权人之间的纠纷解决。
-3、 你自愿使用本功能，简书不对你使用本功能后的关注量、阅读量、最终所得等作任何承诺。
-4、 简书用户是否向你使用赞赏功能发布的文章赠与款项以及赠与款项的数额由其自主选择、自行决定。你应当尊重微信用户的自主选择权，不得以任何方式 强迫、威胁、诱导用户，不得以任何方式挖苦、讽刺、侮辱、诋毁或者歧视对待未进行赠与的用户。
-5、 你应当在合法合规的前提下使用本功能，不得将本功能用于违反法律法规、政策及违背公序良俗、社会公德或干扰微信公众平台正常运营和侵犯其他用户或第三方合法权益的目的。
-6、 你使用赞赏功能发布文章的行为应当符合简书开发本并且提供本功能的目的。以下情形不得对文章使用赞赏功能：
-7、 募捐，或类似资金筹集为目的的文章中使用本功能，包括但不限于公益筹款、众筹、乞讨，或者带有宗教色彩的募集、募捐等；
-8、 使用本功能进行赌博或抽奖的；
-9、 使用本功能售卖商品（任何实物或虚拟商品）的；
-10、 以提供增值服务利诱用户进行赞赏的；
-11、 其他不符合简书开发本功能目的的情形。
-
-四、 简书的权利及义务
-1、 为保障业务安全，简书有权采用技术手段审核你使用赞赏功能发布的文章，以确保文章本身不存在抄袭、剽窃或其他风险。但前述审核行为并不代表简书对你成功发布文章的合法性进行认可或担保，并不减轻你对文章合法性的保证责任，由此产生的一切责任和后果仍由你单独承担。
-
-2、 为确保文章不存在抄袭风险，简书有权要求你提供相关权利证明文件、授权文件、相关机构颁发的权利证书等，你应当配合。
-
-3、 如果发生以下情况，简书有权：立即暂停、中止、停止或永久拒绝你对本功能的使用，并按照相关协议、规则对你和你发布的文章做出处理；暂停结算赞赏所得至你的收款账户；同时，简书有权将尚未结算的赞赏所得剩余款项作为违约金或损害赔偿金予以扣除而不予返还，剩余款项不足以抵扣 违约金或损害赔偿金的，简书有权继续向你追偿：
-(1) 你的行为违反了本协议中对于用户行为规范的相关约定；
-(2) 你发布的文章受到行政司法机关违法调查或受到第三方的投诉，尚未解决；
-(3) 你以非法目的使用本功能；
-(4) 你将本功能或本功能涉及的任何文档、图片、技术接口提供或转让给其他任何第三方，或利用简书所提供的功能、信息、内容或服务从事本协议以外的任 何商业活动；
-
-4、 你未经简书事先书面同意，将获知的简书未公布的信息告知其他任何第三方；
-
-5、 为规避简书监督或者其他目的，使用其他支付工具或支付系统；
-
-6、 知己有权按照包括但不限于公安机关、检察机关、法院、海关、税务机关、中国人民银行等有权机关的要求对你的资金及账户进行查询、 冻结或划扣。
-
-五、 违规处理
-1、 如果知己发现或收到他人举报或投诉用户违反本协议约定的，简书有权不经通知随时对相关内容进行删除、屏蔽，并视行为情节对违规用户处以包括但不限于警告、限制或禁止使用部分或全部功能、服务暂停直至终止、冻结或划扣相关款项等处罚。
-
-2、 知己有权依合理判断对违反有关法律法规或本协议规定的行为进行处罚，对违法违规的任何用户采取适当的法律行动，并依据法律法规保 存有关信息向有关部门报告等，用户应独自承担由此而产生的一切法律责任。
-
-3、 因你违反本协议或相关协议、规则的规定，导致或产生第三方主张的任何索赔、要求或损失，你应当独立承担责任；简书因此遭受损失的，你也应当一并赔偿。
-
-六、 有效期及终止
-1、 除本协议约定终止之情形外，本协议将会一直有效。
-
-2、 终止的情形：
-(1) 如你书面通知简书不接受本协议或对其的修改，简书有权随时终止向你提供本功能。
-(2) 因不可抗力因素导致你无法继续使用本功能或简书无法提供本功能的，简书有权随时终止协议。
-(3) 本协议约定的其他终止条件发生或实现的，简书有权随时终止向你提供本功能。
-(4) 由于你违反本协议约定，简书依约终止向你提供本功能后，如你后续再直接或间接，或以他人名义注册使用本功能的，简书有权直接单方面暂停或终止提 供本功能。
-(5) 协议生效期间如遇国家法律、法规、国家相关部门及电信运营商有新相关文件出台或政策环境产生变化，致使本协议之签订、履行基础产生根本性变化的。
-
-3、 如本协议或本功能因为任何原因终止的，对于你的帐户中的全部数据或你因使用本功能而存储在简书服务器中的数据等任何信息，简书可将该等信息保留或删除，包括服务终止前你尚未完成的任何数据。
-
-4、 如本协议或本功能因为任何原因终止的，你应自行处理好关于数据等信息的备份以及与你的用户之间的相关事项的处理等。
-
-七、 其他
-1、 一经注册或使用本条款下任何服务，即视为你已阅读并同意接受本条款及上述内容的约束。简书有权在必要时单方修改本条款或上述内容，相关内容变更后，如果你继续使用本功能，即视为你已接受修改后的相关内容。如果你不接受修改后的相关内容，应当停止使用相关功能。
-2、 本条款签订地为中华人民共和国上海市。
-3、 本条款的成立、生效、履行、解释及纠纷解决，适用中华人民共和国大陆地区法律。
-若你和知己之间发生任何纠纷或争议，首先应友好协商解决；协商不成功的，双方均同意将纠纷或争议提交本条款签订地有管辖权的人民法院解决；
-您如果遇到任何问题，请联系我们邮箱：qlvtw411822@sina.cn
+(7) Yuedongting will fully protect users’ personal privacy information through technical means, strengthening internal management, etc., to ensure that it will not disclose or disclose to third parties or provide user registration information and users will store it on Jianshu platform when using network services. The non-public content and information of the server or database, except in the following cases:
+1) Obtain the user's authorization in advance;
+2) According to relevant laws and regulations;
+3) In accordance with the requirements of relevant government authorities and judicial organs;
+4) To safeguard the interests of the public;
+5) To protect the legal rights and interests of Jianshu.
+
+2. Collection of personal information
+When providing services, Yuedongting may collect, store and use the following information about you. If you do not provide relevant information, you may not be able to register as our user or enjoy some of the services we provide, or you may not be able to achieve the intended effects of the relevant services.
+(1) Information provided by you
+
+The relevant personal information you provide to us when you register for an account or use the services of Yuedongting, including but not limited to your real name, credential information, phone number, address, email, etc.;
+The shared information that you provide to other parties through the service of Yuedongting, and the information stored when you use our service.
+(2) Your information we have obtained
+When you use the Yuedongting service, we may collect the following information: When you use the short book service, the system may automatically collect technical information through cookies, web beacons or other methods, including:
+1) Device or software information, including but not limited to the configuration information provided by your mobile device, web browser or other programs used to access our services, your IP address, location information, device storage and mobile device usage Version and device identification code;
+2) Information searched or browsed when using our services, including but not limited to articles you have browsed, keywords searched, and other information and content details that you browse or request when using our services;
+3) Information about the mobile applications (APP) and other software you have used, and information about the mobile applications and software you have used.
+
+3. Use of personal information
+(1) We may use the information collected in the course of providing services to you for the following purposes:
+1) Provide services to you;
+2) When we provide services, it is used for identity verification, customer service, security prevention, fraud monitoring, archiving and backup purposes to ensure the safety of the products and services we provide to you;
+3) Help us design new services and improve our existing services;
+4) Let us know more about how you access and use our services, so as to respond to your personalized needs, such as personalized help services and instructions, or make other responses to you and other users;
+5) Software certification or management software upgrade;
+6) Let you participate in surveys about our products and services.
+
+(2) In order to give you a better experience and to improve our services, we may collect information through a certain service or provide users with non-personal privacy information to third parties, subject to relevant laws and regulations. Way, used for our other services. For example, the information collected when you use one of our services may be used to provide you with specific content, or to show you related, non-general push information.
+
+4. Privacy Policy
+We attach great importance to the protection of your personal information. We have launched and updated the brief "Privacy Policy" in accordance with the latest regulatory requirements.
+
+3. User level classification table
+
+Level classification Condition requirements Scope of authority
+1 Visitors don’t need to register, they can only browse, can’t post articles, leave comments, can’t use rewards, paid reading, points and other services
+2 Registered users Register to browse, publish articles, leave comments, give rewards, or apply to open paid serialization/paid reading and other value-added services
+4. The opening of specific permissions
+When the user opens the specific functions or permissions of the Jianshu platform (including but not limited to paid reading, paid serialization, points malls, etc.), Jianshu may sign with you based on the specific circumstances of your login account and the current Jianshu policies and regulations For specific sub-agreements, if you do not agree with the content of the sub-agreement, you may not be able to use related services or functions.
+
+Please refer to appendix 1 of this main agreement for the use agreement of reward service
+
+5. Provide services according to the status quo
+You understand and agree that Jianshu's services are provided in accordance with the status quo that can be achieved with existing technology and conditions. Jianshu will do its best to provide you with services to ensure the continuity and security of the services; however, it cannot foresee and prevent legal, technical and other risks at any time, including but not limited to force majeure, viruses, Trojan horses, hacker attacks, system instability, Service interruption, data loss and other losses and risks that may be caused by third-party service defects, government actions and other reasons.
+
+6. Equipment
+(1) You should understand that you need to prepare the terminal equipment (such as computers, modems, etc.) related to the relevant services by yourself to use the service of Jianshu, and bear the required expenses (such as telephone charges, Internet charges, etc.).
+(2) You understand and agree that when you use this service, your terminal equipment, bandwidth and other resources will be consumed.
+
+7. Advertising
+(1) You agree that the short notice can send you advertising, promotion or promotional information (including commercial and non-commercial information) by itself or by a third-party advertiser in the process of providing services, and the method and scope of it can be changed without special notice to you. change.
+(2) The short book fulfills relevant obligations to third-party advertisers in accordance with the provisions of the law. You should judge the authenticity of the advertising information by yourself and be responsible for your own judgment. Except as clearly provided by the law, you should conduct transactions based on the advertising information. Jianshu shall not be liable for any loss or damage suffered by the content provided by the aforementioned advertisers.
+(3) You agree that you should prudently judge the authenticity and reliability of the advertising information appearing in the short book service, and unless expressly provided by law, you are responsible for the transactions carried out based on the advertising information.
+(4) You agree that all services or functions that charge you a fee cannot exempt you from accepting the advertisements provided by the short book. Because this is an effective countermeasure for Jianshu to provide comprehensive services to all users, you read this agreement as your understanding and acceptance of the rules.
+
+5. Intellectual Property Statement
+As a content creation and sharing platform, Jianshu has always encouraged users to actively create, share knowledge, and spread culture. We respect and encourage users’ content creation, recognize the importance of protecting intellectual property rights to Jianshu’s survival and development, and promise to protect Intellectual property rights are one of the basic principles of the operation of Jianshu. Based on this basic principle, you should agree to:
+
+1. All original content published by the user on the short book, unless otherwise agreed, the copyright belongs to the user himself.
+2. In the network services provided by Jianshu, the trademarks, logos, layout design, typesetting methods, texts, pictures, graphics, animations, audios, videos, etc., are protected by copyright law, trademark law and other laws without relevant rights. People (including the short book and/or other rights holders) agree in writing that no one may directly or indirectly publish, use, rewrite or redistribute the above content on any platform, or be used for any other purpose. Commercial purpose.
+3. The intellectual property rights of all products, technologies and all programs in the Jianshu platform belong to Jianshu. Any use of yours shall not be regarded as any authorization by Jianshu to you. Your reasonable use of the content of Jianshu platform must meet the following conditions:
+
+(1) You may not use the content of Jianshu platform for commercial purposes;
+(2) You may not claim to the outside that you have any intellectual property rights to the contents of the Jianshu platform;
+(3) When your fair use behavior involves subjects other than you, you must clearly inform those subjects when using it.
+
+For the free content you publish on Jianshu platform, you agree to grant Jianshu a permanent free, irrevocable, non-exclusive license to use such works worldwide, including but not limited to: reproduction rights, adaptation rights, distribution rights , Exhibition rights, broadcasting rights, information network dissemination rights, compilation rights and other copyright property rights. According to this license, Jianshu will have the right to display and promote it on its own or through third-party platforms or platforms under the group company, or through related platforms (including but not limited to Jianshu platform and the official WeChat official account of Jianshu, Toutiao 3rd party channels, such as No., Jianshu cooperation platform, etc.) reprint and distribute, or use the foregoing content in other ways not prohibited by law.
+For your free serial works, Jianshu enjoys the priority to obtain exclusive authorization. When any third party negotiates with you about the publication, distribution, sale, adaptation of derivative works, etc. of free serial works, you should inform the short book as soon as possible, and agree that the short book can be given priority to you under the same conditions Exclusive authorization.
+For the content you upload or publish in the short book, you should ensure that you are the copyright owner or have obtained legal authorization, and that the content will not infringe the legal rights of other third parties. If a third party raises an objection to copyright, Jianshu has the right to verify with you based on specific circumstances, make independent judgments, and take technical means to delete, block or disconnect the link, you should cooperate. If you cause losses to Jianshu or any third party, you shall be responsible for all legal liabilities.
+Jianshu provides users with the option of "All rights reserved, no reprinting". Unless separately authorized by the original author and notified by email (email: help@jianshu.com), content marked "No Reprinting" shall not be reproduced, otherwise it shall be regarded as infringement.
+If any third party infringes your related rights, you agree to authorize Jianshu or its designated agent to issue notices, warnings, complaints, initiate administrative enforcement, litigation procedures, or negotiate settlements on behalf of Jianshu itself or the third party. And you agree to participate if the short book considers it necessaryJoint rights protection.
+The Short Book has the right but not the obligation to review the content you publish, and has the right to conduct suspected infringement of content based on relevant evidence in conjunction with the "Tort Liability Law", the "Regulations on the Protection of Information Network Communication Rights" and other laws and regulations and the short book community guidelines. deal with.
+If there are special regulations in each functional section of the Jianshu platform, the special regulations shall be applied first.
+VI. Illegal Acts
+1. You must abide by laws and regulations when using this service, you must not use this service to engage in illegal activities, and you must not use the short book service to produce, upload, copy, publish, disseminate or reprint the following content, including but not limited to:
+(1) Opposing the basic principles established by the Constitution;
+(2) Endangering national security, leaking state secrets, subverting state power, and undermining national unity;
+(3) Damage to national honor and interests;
+(4) Inciting ethnic hatred, ethnic discrimination, and undermining ethnic unity;
+(5) Undermining the state's religious policies and promoting cults and feudal superstitions;
+(6) Spreading rumors, disturbing social order, and undermining social stability;
+(7) Spreading obscenity, pornography, gambling, violence, murder, terror or instigating crime;
+(8) Insulting or slandering others, infringing on the lawful rights and interests of others;
+(9) Information containing other content prohibited by laws and administrative regulations.
+
+2. If you violate the provisions of this article, the relevant state agencies or institutions may file a lawsuit, fine or take other sanctions against you, and request the briefing for assistance. If you cause damages to Jianshu or a third party, you shall compensate according to law, and Jianshu shall not bear any responsibility.
+
+3. If Jianshu finds or receives reports from others that your published information violates the provisions of this article, Jianshu has the right to make independent judgments and take technical measures to delete, block or disconnect the link. At the same time, Jianshu reserves the right to take measures including but not limited to suspending or terminating services, restricting, freezing or terminating account use, and investigating legal liabilities, depending on the nature of the user's behavior.
+
+4. If you violate the provisions of this article and cause any third party damage, you shall bear the responsibility independently; if the Jianshu suffers losses as a result, you shall also compensate for it.
+
+5. Violation of this clause shall be regarded as a serious breach of your contract. Jianshu can suspend your service, terminate the service agreement and legal relationship between the two parties, and do not need to refund the fees (if any) you paid, and it will be deemed that you have paid Jianshu. If the book’s liquidated damages are not enough to make up for the loss of Jianshu, Jianshu can also recourse against you through other legal channels.
+
+7. Complaint handling
+1. Jianshu attaches great importance to the balance between free expression and legitimate rights. It is the legal obligation of Jianshu community to delete illegal information in accordance with the law.
+2. The briefing book accepts infringement reports of infringements on the legal rights and interests of enterprises or individuals in the community, including but not limited to personal privacy, rumors and defamation, and commercial infringement.
+(1) Involving personal privacy: The content of the release directly involves identity information, such as personal name, home address, ID number, work unit, private phone and other detailed personal privacy;
+(2) Rumor and slander: direct abuse, insults, fictitious slander, malicious slander, etc. in the published content (including natural persons and enterprises);
+(3) Commercial infringement: disclosure of corporate business secrets and other content that cannot be discussed publicly under the confidentiality agreement.
+3. If an individual or unit finds that there is content on the short book that infringes on their own legal rights, please contact the short book (email: help@jianshu.com). In order to ensure that the problem can be handled in a timely and effective manner, please submit true, valid, complete and clear materials, otherwise it will not be accepted. Please use the following format (including the serial number of each clause):
+(1) The right holder owns trademark rights, copyrights, and/or other proof of ownership of the suspected infringing content; if the reporter is not the right holder, the reporter should provide a written authorization certificate for reporting on behalf of the company.
+(2) Fully and clearly describe the content that infringes the lawful rights and interests of the right holder, provide the specific page address of the suspected infringing content in the short book, and specify which content of the suspected infringing content infringes the lawful rights and interests of the above-listed right holder;
+(3) The specific contact information of the right holder, including name, ID or passport copy (for natural persons), unit registration certificate (for units), mailing address, telephone number, fax and e-mail;
+(4) In the infringement report, add the following statement on the authenticity of the reported content:
+1) I am the legal right holder of the reported content;
+2) The content that I reported published in the Jianshu community violated my corresponding legal rights;
+3) If the content of this infringement report is not completely true, I will bear all legal liabilities arising therefrom.
+
+4. Processing flow
+(1) You agree that the short form has the right to independently make judgments on whether the complaint information falls within the scope of platform supervision, and not all applications for short form must be accepted. The complaint accepted by the Short Book will be processed and a reply will be given within seven working days from the receipt of the report email. During the processing period, no telephone, mail or other inquiry services are provided.
+(2) The content that has been deleted or processed by the short book appears, but the search engines such as Baidu and Google can still be searched. This is because the search engines such as Baidu and Google have their own cache. Such problems have no right and cannot be handled by the short book. Therefore, the relevant application will not be accepted.
+(3) This is the only official infringement complaint channel for Jianshu Community, and no other ways to deal with this business are provided for the time being. The legal disputes caused by the commercial behavior of users in Jianshu are handled by both parties themselves and have nothing to do with Jianshu.
+
+8. Force majeure and immunity
+1. You understand and agree that in the process of using Jianshu services, risk factors such as force majeure may be encountered, which may interrupt the services provided by Jianshu. Force majeure refers to unforeseen, insurmountable, and unavoidable objective events that have a significant impact on one or both parties, including but not limited to natural disasters such as floods, earthquakes, epidemics and storms, etc., as well as social events such as wars, turmoil, and government actions Wait. In the case of the above situation, Jianshu will work hard to cooperate with relevant units at the first time and repair it in a timely manner. However, Jianshu is exempt from liability within the scope permitted by law for the losses caused to you.
+
+2. To the extent permitted by law, Jianshu is not responsible for service interruption or obstruction caused by the following circumstances:
+(1) Damaged by computer viruses, Trojan horses or other malicious programs, or hacker attacks;
+(2) The user's or Jianshu's computer software, system, hardware and communication lines are faulty;
+(3) Improper operation by the user;
+(4) The user uses the Jianshu service in a way that is not authorized by the Jianshu;
+(5) Other situations beyond the control or reasonably foreseeable by Jianshu.
+
+3. You understand and agree that in the process of using Jianshu services, you may encounter risks caused by network information or other user behaviors. Jianshu does not verify the authenticity, applicability and legality of any information that is not published by Jianshu Take responsibility, and not be responsible for the damage caused to you by the infringement. These risks include but are not limited to:
+(1) Anonymous or pseudonymous information from others that contains threatening, defamatory, offensive or illegal content;
+(2) Due to the use of the services under this agreement, any psychological, physical harm and economic loss caused or likely to be caused by others' misleading, deceit or other;
+(3) Other risks caused by network information or user behavior.
+
+4. You understand and agree that the services provided by Jianshu are not designed for certain specific purposes (including but not limited to nuclear facilities, military use, medical facilities, transportation and communication and other important fields), if the above is caused by software or services Jian Shu does not assume legal responsibility for personnel casualties, property losses and environmental damage caused by operation failures.
+
+5. Jianshu obtains the right to deal with illegal content in accordance with this agreement. This right does not constitute the obligation or promise of Jianshu, and Jianshu cannot guarantee timely detection of illegal activities or corresponding treatment.
+
+6. Under any circumstance, you should not trust loans, ask for passwords or other network information involving property. Involving property operations, please verify the identity of the other party first, and always pay attention to the briefing book or the tips on preventing fraud and crimes issued by other departments.
+
+7. The content published by users in Jianshu only expresses their personal positions and opinions, and does not represent the positions or opinions of Jianshu. As the publisher of the content, the user is responsible for the published content. All disputes caused by the published content shall be borne by the publisher of the content for all legal and joint liabilities; as a reader, the user shall be responsible for the articles they see. The content is screened, and all consequences arising from operations in accordance with the content are assumed. Jianshu does not assume any legal and joint liability.
+
+9. Entry into force and modification of the agreement
+1. If you enter the Jianshu and use the service of Jianshu, it is deemed that you have read this agreement and accept the constraints of this agreement.
+2. Jianshu reserves the right to modify the terms of this agreement when necessary. You can check the latest version of the terms of the agreement on the relevant service page.
+3. After the terms of this agreement are changed, if you continue to use the services provided by Jianshu, you will be deemed to have accepted the revised agreement. If you do not accept the revised agreement, you should exit Jianshu and stop using the services provided by Jianshu.
+
+X. Suspension and termination of services
+1. Jianshu may change the content of the service provided from time to time, and may also interrupt, suspend or terminate the service.
+2. In the event of any of the following situations, Jianshu reserves the right to suspend or terminate the services provided to you without notice:
+(1) According to the law, you should submit true information, and the personal information you provided is untrue, or inconsistent with the information at the time of registration and failed to provide reasonable proof;
+(2) You are suspected of violating relevant laws and regulations;
+(3) In accordance with legal provisions or requirements of competent authorities;
+(4) For safety reasons or other necessary circumstances;
+(5) Other situations expressly agreed in this agreement.
+
+11. Application of law and dispute resolution
+1. The place where this agreement was signed is Xuhui District, Shanghai, People's Republic of China.
+2. The establishment, entry into force, performance, interpretation and dispute resolution of this agreement shall be governed by the laws of the Mainland of the People’s Republic of China (for the purpose of this contract only, Hong Kong, Taiwan, and Macau are not included).
+3. If there is any dispute or dispute between you and Jianshu, you should first resolve it through friendly negotiation; if the negotiation fails, you agree to submit the dispute or dispute to the jurisdiction of the people's court where this agreement was signed.
+4. The headings of all the terms of this agreement are for reading convenience only, and they have no actual meaning and cannot be used as the basis for interpretation of the meaning of this agreement.
+5. No matter the terms of this agreement are partially invalid or unenforceable for any reason, the remaining terms are still valid and binding on both parties.
+
+12. Use by minors
+1. If the user is under the age of 18, he is a minor and should read this agreement and use the short book service under the supervision and guidance of the guardian.
+
+2. Minor users are not deeply involved in the world, are easily confused by network virtual images, and have strong curiosity. They lack the ability to deal with situations according to circumstances, and are easy to be used by people with ulterior motives and lack the ability to protect themselves. Therefore, minor users should pay attention to the following matters when using this service, improve safety awareness, and strengthen self-protection:
+(1) Recognize the difference between the online world and the real world, and avoid being addicted to the Internet and affecting daily study and life;
+(2) When filling in personal data, strengthen the awareness of personal protection to prevent bad elements from harassing personal life;
+(3) Under the guidance of guardians or teachers, learn to use the Internet correctly;
+(4) Avoid random meetings with unfamiliar netizens or participation in social activities, lest criminals have the opportunity to take advantage of them and endanger their own safety;
+(5) Before using the relevant paid services provided by the Short Book, you should obtain the consent of the guardian and use your legal own property to obtain such paid services.
+
+3. Guardians and schools should give more guidance when minors use the short book service. In particular, parents should be concerned about the growth of their children, pay attention to communication with their children, and guide their children on the safety issues they should pay attention to when going online, so as to take precautions.
+
+13. Other
+1. The short book will formulate other sub-agreements based on platform function differentiation or other needs. If the sub-agreement is inconsistent with this agreement, the terms of the sub-agreement shall be applied first; matters not covered by the sub-agreement shall still be subject to this agreement.
+2. If you have comments or suggestions on this agreement or this service, you can contact Jianshu customer service, and we will give you the necessary help.
+
+Attachment 1: Agreement for the use of Jianshu platform reward function
+
+1. Notice to users
+1. Jianshu platform (hereinafter referred to as "platform" including Jianshu web terminal, Jianshu app and other mobile device terminals, etc.) is a product of Shanghai Baiji Information Technology Co., Ltd.
+2. The platform provides Internet-based platform user services in accordance with the provisions of this agreement and various operating rules issued from time to time.
+3. Users should abide by relevant local laws and regulations and respect local ethics and customs when using various services provided by the platform. If the user's behavior violates local laws, regulations or moral customs, he shall be solely responsible for this.
+4. Users are obliged to avoid getting the platform involved in political and public events due to the use of various services provided by the platform.
+
+2. Introduction to Reward Service
+1. Users should understand and agree that the reward service is a function provided by Jianshu platform to registered users, allowing registered users to voluntarily donate money to the content of articles published by registered users of other Jianshu platforms to show encouragement. Referred to as "this feature" or "appreciated feature" for short.
+2. Jianshu platform appreciation function users: refer to individual users who have effectively registered and use the Jianshu platform appreciation function, referred to as "you" or "appreciation users".
+3. Reward income: refers to the amount of money donated by Jianshu platform users after deducting the third-party payment service fee and the corresponding channel technical service cost. You need to declare the reward income by yourself according to the law.
+4. This function is for Jianshu as a network service provider to provide corresponding technical support and payment and settlement channels for Jianshu users to voluntarily donate money to the content of articles published by other registered users to show encouragement. The user of Jianshu will decide whether to give the gift or not, but after the gift is not allowed to be irrevocable due to legal circumstances or relevant regulations; Jianshu, as a neutral platform that provides the information publishing function, provides technical support for the smooth realization of this function.
+
+3. The rights and obligations of users
+1. You should ensure that the articles published using the appreciation function are created by you and that you have the right to publish, or obtain the legal, effective and complete authorization of the original right holder to allow you to publish and obtain benefits.
+2. If the article you publish is authorized by others, you should negotiate with the original right holder in advance as to whether to use the appreciation function and how to distribute the appreciation income. Jianshu will not and cannot intervene in the dispute resolution between you and the authorized person.
+3. You use this function voluntarily, and Jianshu does not make any promises about the amount of attention, reading, and final income after you use this function.
+4. Whether Jianshu users donate money to articles published by you using the appreciation function and the amount of donation money is their own choice and decision. You should respect the discretion of WeChat users, and must not force, threaten, or induce users in any way, and must not sarcasm, sarcasm, insult, slander, or discriminate against users who have not given gifts in any way.
+5. You should use this function on the premise of legal compliance. You must not use this function for purposes that violate laws, regulations, policies, and violate public order and good customs, social ethics, or interfere with the normal operation of the WeChat public platform and infringe the legitimate rights and interests of other users or third parties .
+6. You use the appreciation function to publish13. Other
+1. The short book will formulate other sub-agreements based on platform function differentiation or other needs. If the sub-agreement is inconsistent with this agreement, the terms of the sub-agreement shall be applied first; matters not covered by the sub-agreement shall still be subject to this agreement.
+2. If you have comments or suggestions on this agreement or this service, you can contact Jianshu customer service, and we will give you the necessary help.
+
+Attachment 1: Agreement for the use of Jianshu platform reward function
+
+1. Notice to users
+1. Jianshu platform (hereinafter referred to as "platform" including Jianshu web terminal, Jianshu app and other mobile device terminals, etc.) is a product of Shanghai Baiji Information Technology Co., Ltd.
+2. The platform provides Internet-based platform user services in accordance with the provisions of this agreement and various operating rules issued from time to time.
+3. Users should abide by relevant local laws and regulations and respect local ethics and customs when using various services provided by the platform. If the user's behavior violates local laws, regulations or moral customs, he shall be solely responsible for this.
+4. Users are obliged to avoid getting the platform involved in political and public events due to the use of various services provided by the platform.
+
+2. Introduction to Reward Service
+1. Users should understand and agree that the reward service is a function provided by Jianshu platform to registered users, allowing registered users to voluntarily donate money to the content of articles published by registered users of other Jianshu platforms to show encouragement. Referred to as "this feature" or "appreciated feature" for short.
+2. Jianshu platform appreciation function users: refer to individual users who have effectively registered and use the Jianshu platform appreciation function, referred to as "you" or "appreciation users".
+3. Reward income: refers to the amount of money donated by Jianshu platform users after deducting the third-party payment service fee and the corresponding channel technical service cost. You need to declare the reward income by yourself according to the law.
+4. This function is for Jianshu as a network service provider to provide corresponding technical support and payment and settlement channels for Jianshu users to voluntarily donate money to the content of articles published by other registered users to show encouragement. The user of Jianshu will decide whether to give the gift or not, but after the gift is not allowed to be irrevocable due to legal circumstances or relevant regulations; Jianshu, as a neutral platform that provides the information publishing function, provides technical support for the smooth realization of this function.
+
+3. The rights and obligations of users
+1. You should ensure that the articles published using the appreciation function are created by you and that you have the right to publish, or obtain the legal, effective and complete authorization of the original right holder to allow you to publish and obtain benefits.
+2. If the article you publish is authorized by others, you should negotiate with the original right holder in advance as to whether to use the appreciation function and how to distribute the appreciation income. Jianshu will not and cannot intervene in the dispute resolution between you and the authorized person.
+3. You use this function voluntarily, and Jianshu does not make any promises about the amount of attention, reading, and final income after you use this function.
+4. Whether Jianshu users donate money to articles published by you using the appreciation function and the amount of donation money is their own choice and decision. You should respect the discretion of WeChat users, and must not force, threaten, or induce users in any way, and must not sarcasm, sarcasm, insult, slander, or discriminate against users who have not given gifts in any way.
+5. You should use this function on the premise of legal compliance. You must not use this function for purposes that violate laws, regulations, policies, and violate public order and good customs, social ethics, or interfere with the normal operation of the WeChat public platform and infringe the legitimate rights and interests of other users or third parties .
+6. You use the appreciation function to publishThe behavior of the article should be in line with the purpose of the short book development and to provide this function. You cannot use the appreciation function for articles in the following situations:
+7. Use this function in articles for fundraising or similar fundraising purposes, including but not limited to charity fundraising, crowdfunding, begging, or religious fundraising, fundraising, etc.;
+8. Use this function for gambling or lottery;
+9. Use this function to sell goods (any physical or virtual goods);
+10. To provide value-added services to induce users to appreciate;
+11. Other situations that do not meet the purpose of this function developed by Jianshu.
+
+Fourth, the rights and obligations of the short book
+1. In order to ensure business security, Jianshu reserves the right to use technical means to review your articles published using the appreciation function to ensure that the article itself does not have plagiarism, plagiarism or other risks. However, the aforementioned review behavior does not mean that Jianshu recognizes or guarantees the legality of your successful publication of the article, and does not reduce your responsibility for guaranteeing the legality of the article. All responsibilities and consequences arising therefrom are still borne by you alone.
+
+2. In order to ensure that there is no risk of plagiarism in the article, Jianshu has the right to request you to provide relevant proof of rights, authorization documents, and rights certificates issued by relevant agencies. You should cooperate.
+
+3. If the following situations occur, Jianshu has the right to: immediately suspend, suspend, stop or permanently refuse your use of this function, and deal with you and your articles in accordance with relevant agreements and rules; the suspension of settlement appreciation will be paid to you At the same time, Jianshu reserves the right to deduct the unsettled surplus of appreciation as liquidated damages or damages and not return it. If the remaining money is not enough to deduct the liquidated damages or damages, the Jianshu has Right to continue to recover from you:
+(1) Your behavior violates the relevant provisions of this agreement on the user's code of conduct;
+(2) The article you published has been investigated by administrative and judicial authorities for violation of law or complained by a third party, but has not been resolved;
+(3) You use this function for illegal purposes;
+(4) You provide or transfer this function or any document, picture, technical interface involved in this function to any other third party, or use the function, information, content or service provided by the short book to engage in any commercial activities outside of this agreement ；
+
+4. You inform any third party of the unpublished information in the short book without the prior written consent of the short book;
+
+5. Use other payment tools or payment systems in order to circumvent the supervision of short scripts or for other purposes;
+
+6. The confidant has the right to inquire, freeze or deduct your funds and accounts in accordance with the requirements of the public security organs, procuratorial organs, courts, customs, taxation organs, People's Bank of China and other competent authorities.
+
+V. Handling of Violations
+1. If the confidant finds or receives reports from others or complains that users have violated this agreement, Jianshu reserves the right to delete and block relevant content at any time without notice, and impose but not limited to warnings and restrictions on users who violate the rules according to the circumstances of the behavior. Or prohibit the use of part or all of the functions, service suspension until termination, freezing or deduction of relevant funds and other penalties.
+
+2. The confidant has the right to punish violations of relevant laws and regulations or the provisions of this agreement based on reasonable judgments, take appropriate legal actions against any user who violates laws and regulations, and save relevant information in accordance with laws and regulations to report to relevant departments, etc., users should be alone Bear all legal responsibilities arising from this.
+
+3. You should be solely responsible for any claims, demands or losses claimed by a third party due to your violation of the provisions of this agreement or related agreements and rules; you should also be responsible for any losses suffered by Jianshu as a result.
+
+6. Validity period and termination
+1. Except for the termination of this agreement, this agreement will remain valid.
+
+2. Circumstances of termination:
+(1) If you notify Jianshu in writing that you do not accept this agreement or modify it, Jianshu reserves the right to terminate the provision of this function to you at any time.
+(2) If you cannot continue to use this function or Jianshu cannot provide this function due to force majeure, Jianshu reserves the right to terminate the agreement at any time.
+(3) If other termination conditions stipulated in this agreement occur or are realized, Jianshu reserves the right to terminate the provision of this function to you at any time.
+(4) Due to your violation of this agreement, after Jianshu terminates the provision of this function to you in accordance with the agreement, if you subsequently directly or indirectly, or register to use this function in the name of another person, Jianshu has the right to unilaterally suspend or terminate it directly Provide this function.
+(5) During the effective period of the agreement, if there are new relevant documents issued by national laws, regulations, relevant state departments and telecom operators or changes in the policy environment, the basis for signing and fulfilling this agreement will be fundamentally changed.
+
+3. If this agreement or this function is terminated for any reason, for all the data in your account or any information stored in the Jianshu server due to your use of this function, Jianshu may retain or retain such information. Delete, including any data that you have not completed before the termination of the service.
+
+4. If this agreement or this function is terminated for any reason, you should handle the backup of data and other information and the handling of related matters with your users.
+
+Seven, other
+1. Once you have registered or used any service under these terms, it is deemed that you have read and agreed to be bound by these terms and the above content. Jianshu reserves the right to unilaterally modify these terms or the above content when necessary. After the relevant content is changed, if you continue to use this function, you will be deemed to have accepted the revised content. If you do not accept the revised content, you should stop using the relevant functions.
+2. The place of signing this clause is Shanghai, the People's Republic of China.
+3. The establishment, effectiveness, performance, interpretation and dispute resolution of these terms shall be governed by the laws of the mainland of the People's Republic of China.
+If there is any dispute or dispute between you and your confidant, you should first settle it through friendly negotiation; if the negotiation is unsuccessful, both parties agree to submit the dispute or dispute to the people’s court with jurisdiction where these terms are signed for settlement;
+If you encounter any problems, please contact us by email: qlvtw411822@sina.cn
